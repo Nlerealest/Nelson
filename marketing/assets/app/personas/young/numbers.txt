@@ -1,10 +1,9 @@
-# What the app shows on 2026-11-28 for this persona (sample-data.mjs). Use these numbers in videos.
+# What the app shows on 2026-11-29 for this persona (sample-data.mjs). Use these numbers in videos.
 persona young - Young professional, single, sells phone accessories on the side - income a month 740000
-safe 13286 leftToday 13286 days 3 available 39857.142857142855
-surplus 134452 needed 101143
+safe 19929 leftToday 19929 days 2 available 39857.142857142855
+surplus 137839 needed 101143
  goal New phone 57143
  goal Rainy-day fund 44000
- budget Church & Giving pace 21429
 [
   'You kept 21% of your income (K153,000).',
   'Most money went to Rent: K220,000 (37% of spending).',
