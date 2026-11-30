@@ -1,0 +1,59 @@
+{
+  "expo": {
+    "name": "Ngongole",
+    "slug": "ngongole",
+    "scheme": "ngongole",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "description": "Loan management for Malawian microfinance lenders: clients, applications, approvals, disbursements, repayments, collections and reports.",
+    "ios": {
+      "bundleIdentifier": "mw.nelson.ngongole",
+      "supportsTablet": true,
+      "config": {
+        "usesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "mw.nelson.ngongole",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#0e4a7b",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "blockedPermissions": [
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "output": "single"
+    },
+    "plugins": [
+      [
+        "expo-router",
+        {
+          "root": "./src/app"
+        }
+      ],
+      "expo-status-bar",
+      "expo-sharing",
+      "@react-native-community/datetimepicker",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 180,
+          "backgroundColor": "#0e4a7b"
+        }
+      ],
+      "expo-font",
+      "./plugins/withReleaseSigning"
+    ]
+  }
+}

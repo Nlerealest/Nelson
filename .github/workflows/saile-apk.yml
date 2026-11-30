@@ -1,0 +1,85 @@
+# Builds Ngongole, the loan management app in saile/, and publishes it as the
+# "ngongole-latest" release:
+# https://github.com/Nlerealest/Nelson/releases/download/ngongole-latest/ngongole.apk
+#
+# Signed with the same release key as Ndalama when those secrets are set.
+name: Ngongole APK
+
+on:
+  push:
+    branches: [ccr-0a3b2d21-cooanh]
+    paths: ['saile/**', '.github/workflows/saile-apk.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: saile-apk
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    defaults:
+      run:
+        working-directory: saile
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: saile/package-lock.json
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Lint
+        run: npx expo lint
+
+      - name: Test
+        run: npm test
+
+      - name: Generate native Android project
+        run: npx expo prebuild --platform android --no-install
+
+      - name: Write release signing key
+        env:
+          KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+        run: |
+          if [ -n "$KEYSTORE_BASE64" ]; then
+            echo "$KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/release.p12"
+            echo "NDALAMA_KEYSTORE_FILE=$RUNNER_TEMP/release.p12" >> "$GITHUB_ENV"
+          else
+            echo "::warning::No release key secrets: signing with the debug key."
+          fi
+
+      - name: Build APK
+        working-directory: saile/android
+        env:
+          NDALAMA_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+        run: ./gradlew assembleRelease --no-daemon -PreactNativeArchitectures=arm64-v8a,armeabi-v7a
+
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp android/app/build/outputs/apk/release/app-release.apk ngongole.apk
+          TITLE="Ngongole $(node -p "require('./app.json').expo.version")"
+          NOTES="Ngongole, loan management for microfinance lenders. From commit ${GITHUB_SHA::7}. On your Android phone: download ngongole.apk, open it and allow installing from your browser if asked."
+          # Never delete the old download first: replace the file in place, so
+          # the link keeps working even if publishing fails.
+          if gh release view ngongole-latest >/dev/null 2>&1; then
+            gh release upload ngongole-latest ngongole.apk --clobber
+            gh release edit ngongole-latest --title "$TITLE" --notes "$NOTES" --prerelease
+          else
+            gh release create ngongole-latest ngongole.apk --target "$GITHUB_SHA" --prerelease --title "$TITLE" --notes "$NOTES"
+          fi
