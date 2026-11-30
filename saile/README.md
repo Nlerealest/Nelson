@@ -1,6 +1,6 @@
 # Ngongole: loan management for Malawian microlenders
 
-*Ngongole* means "loan" or "debt" in Chichewa. It is a loan management system for microfinance companies, built first as a demo for **Saile Financial Services** (Zomba and other branches). It runs on **Android phones and tablets, iPhone, and any office PC through a web browser**, all from one Expo / React Native codebase.
+*Ngongole* means "loan" or "debt" in Chichewa. It is a loan management system for microfinance companies, built first as a demo for **Saile Financial Services** (Zomba and other branches). It is an **Android app (APK)** for phones and tablets. An **iPhone version** will follow from the same Expo / React Native codebase, with no rewrite needed.
 
 The sales pitch and research notes are in **[PITCH.md](PITCH.md)**.
 
@@ -21,20 +21,22 @@ The sales pitch and research notes are in **[PITCH.md](PITCH.md)**.
 | **Reports** | Monthly payouts, collections, fees and collection rate, broken down by product, branch, loan officer and payment method. Also a PAR ageing table (1–30, 31–60, 61–90 and over 90 days). Exports the loan book and payments as **CSV for Excel**. |
 | **Data** | Back up to a file (Google Drive, WhatsApp or email) and restore it. Works fully offline. |
 
-## Try it
+## Install it
 
-### On a computer (quickest, good for a demo on a laptop or projector)
+### Android (the product)
 
-```bash
-cd saile
-npm install
-npx expo start --web
-```
+On the Android phone or tablet, open this link and install:
+**https://github.com/Nlerealest/Nelson/releases/download/ngongole-latest/ngongole.apk**
 
-### On an Android phone or tablet
+Allow "install from this source" if Android asks. The **Ngongole APK** GitHub Action rebuilds this file on every change to `saile/`, so the link always serves the latest version.
 
-Install **Expo Go** from the Play Store, then run `npx expo start` in `saile/` and scan the QR code. When the **Ngongole APK** GitHub Action finishes, an installable APK is also published at
-`https://github.com/Nlerealest/Nelson/releases/download/ngongole-latest/ngongole.apk`.
+### iPhone (coming later)
+
+The code is already cross-platform. Releasing on iPhone needs an Apple Developer account (US$99 a year) and a build with `npx eas-cli@latest build --platform ios`, then App Store or TestFlight distribution.
+
+### For development
+
+`npx expo start` in `saile/`, then scan the QR code with Expo Go, or press `w` to preview it in a browser.
 
 ### First sign-in
 

@@ -37,3 +37,6 @@ marketing/campaigns/*/song.*
 # Python bytecode
 __pycache__/
 *.pyc
+
+# Client proposals contain pricing: keep them out of this public repository
+saile/proposal/

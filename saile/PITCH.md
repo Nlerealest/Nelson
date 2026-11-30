@@ -44,7 +44,7 @@ Research notes, a meeting plan and a proposal. Written 30 November 2026.
 
 ## 3. How to run the meeting (15 minutes)
 
-**Before you go:** load the demo loan book (Settings → Load demo loan book) on your phone or laptop. Have the APK link ready to install on their phone.
+**Before you go:** install the APK on your Android phone (link in README) and load the demo loan book (Settings → Load demo loan book). Bring the link so you can install it on their phone in the meeting. iPhone support is on the roadmap.
 
 1. **Ask first (5 min).** Use the discovery questions in section 5. Listen for pain: "we use books", "Excel", "we don't know who is late", "month-end reports take days", "staff mistakes or fraud".
 2. **Show (7 min).** Follow their day:
@@ -95,7 +95,8 @@ Ask for **50% of the set-up fee upfront** after the pilot is accepted.
 | 4 | Reserve Bank report formats | Generate their returns straight from the loan book |
 | 5 | Document photos | Photograph the payslip, ID and bank statement at application |
 | 6 | Credit bureau checks | Check the client before approval, if Saile uses a CRB |
-| 7 | Customer app or USSD | Clients check their balance and apply themselves |
+| 7 | **iPhone version** | Same app on iOS through the App Store (no rewrite) |
+| 8 | Customer app or USSD | Clients check their balance and apply themselves |
 
 ### Data protection
 
