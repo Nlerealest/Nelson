@@ -1,7 +1,7 @@
-# What the app shows on 2026-12-02 for this persona (sample-data.mjs). Use these numbers in videos.
+# What the app shows on 2026-12-03 for this persona (sample-data.mjs). Use these numbers in videos.
 persona corporate - Senior manager in Lilongwe, sells broilers on the side - income a month 1730000
-safe 14133 leftToday 14133 days 30 available 423982.40469208214
-surplus 634667 needed 234018
+safe 14620 leftToday 14620 days 29 available 423982.40469208214
+surplus 672667 needed 234018
  goal New car 161290
  goal Emergency fund 72727
 [

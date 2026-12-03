@@ -1,7 +1,7 @@
-# What the app shows on 2026-12-02 for this persona (sample-data.mjs). Use these numbers in videos.
+# What the app shows on 2026-12-03 for this persona (sample-data.mjs). Use these numbers in videos.
 persona family - Parent of three, two salaries and a tailoring business - income a month 1750000
-safe 25379 leftToday 25379 days 30 available 761367.3469387755
-surplus 663000 needed 181633
+safe 26254 leftToday 26254 days 29 available 761367.3469387755
+surplus 701000 needed 181633
  goal Children's school fees 100000
  goal Family car 81633
 [
