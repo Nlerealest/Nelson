@@ -1,7 +1,7 @@
-# What the app shows on 2026-12-05 for this persona (sample-data.mjs). Use these numbers in videos.
+# What the app shows on 2026-12-06 for this persona (sample-data.mjs). Use these numbers in videos.
 persona young - Young professional, single, sells phone accessories on the side - income a month 740000
-safe 10624 leftToday 10624 days 27 available 286857.14285714284
-surplus 374667 needed 101143
+safe 9879 leftToday 9879 days 26 available 256857.14285714284
+surplus 344667 needed 101143
  goal New phone 57143
  goal Rainy-day fund 44000
 [
