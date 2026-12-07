@@ -1,7 +1,7 @@
-# What the app shows on 2026-12-06 for this persona (sample-data.mjs). Use these numbers in videos.
+# What the app shows on 2026-12-07 for this persona (sample-data.mjs). Use these numbers in videos.
 persona business - Owns two shops in Blantyre, runs a minibus on the side - income a month 3000000
-safe 28846 leftToday 28846 days 26 available 750000
-surplus 1320667 needed 480000
+safe 20000 leftToday 20000 days 25 available 500000
+surplus 1070667 needed 480000
  goal Second shop 360000
  goal Land in Area 47 120000
 [
