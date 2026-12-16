@@ -1,16 +1,15 @@
-# What the app shows on 2026-12-15 for this persona (sample-data.mjs). Use these numbers in videos.
+# What the app shows on 2026-12-16 for this persona (sample-data.mjs). Use these numbers in videos.
 persona business - Owns two shops in Blantyre, runs a minibus on the side - income a month 3000000
-safe 0 leftToday 0 days 17 available -184000
-surplus 384800 needed 480000
- - warning "Second shop" is off track: it needs K360,000 a month but you are on course to save about K288,600. At this rate it takes 32 months instead of 25.
- - warning "Land in Area 47" is off track: it needs K120,000 a month but you are on course to save about K96,200. At this rate it takes 32 months instead of 25.
- - tip Tip: Family support is your biggest everyday cost this month (K250,000). Cutting about K95,200 from spending this month would put your goals back on track.
+safe 26000 leftToday 26000 days 16 available 416000
+surplus 414250 needed 480000
+ - warning "Second shop" is off track: it needs K360,000 a month but you are on course to save about K310,688. At this rate it takes 29 months instead of 25.
+ - warning "Land in Area 47" is off track: it needs K120,000 a month but you are on course to save about K103,563. At this rate it takes 29 months instead of 25.
+ - tip Tip: Family support is your biggest everyday cost this month (K250,000). Cutting about K65,750 from spending this month would put your goals back on track.
  goal Second shop 360000
  goal Land in Area 47 120000
- budget Groceries pace 330667
- budget Transport pace 462933
- budget Airtime & Data pace 310000
- budget Church & Giving pace 310000
+ budget Transport pace 434000
+ budget Airtime & Data pace 290625
+ budget Church & Giving pace 290625
 [
   'You kept 20% of your income (K614,000).',
   'Most money went to Rent: K900,000 (38% of spending).',
