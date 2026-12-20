@@ -1,16 +1,16 @@
-# What the app shows on 2026-12-19 for this persona (sample-data.mjs). Use these numbers in videos.
+# What the app shows on 2026-12-20 for this persona (sample-data.mjs). Use these numbers in videos.
 persona corporate - Senior manager in Lilongwe, sells broilers on the side - income a month 1730000
-safe 9922 leftToday 9922 days 13 available 128982.40469208214
-surplus 218263 needed 234018
- - warning "New car" is off track: it needs K161,290 a month but you are on course to save about K150,432. At this rate it takes 34 months instead of 31.
- - warning "Emergency fund" is off track: it needs K72,727 a month but you are on course to save about K67,831. At this rate it takes 12 months instead of 11.
- - tip Tip: Transport is your biggest everyday cost this month (K168,000). Cutting about K15,754 from spending this month would put your goals back on track.
+safe 10749 leftToday 10749 days 12 available 128982.40469208214
+surplus 230500 needed 234018
+ - warning "New car" is off track: it needs K161,290 a month but you are on course to save about K158,866. At this rate it takes 32 months instead of 31.
+ - warning "Emergency fund" is off track: it needs K72,727 a month but you are on course to save about K71,634. At this rate it takes 12 months instead of 11.
+ - tip Tip: Transport is your biggest everyday cost this month (K168,000). Cutting about K3,518 from spending this month would put your goals back on track.
  goal New car 161290
  goal Emergency fund 72727
- budget Groceries pace 261053
- budget Transport pace 274105
- budget Airtime & Data pace 117474
- budget Church & Giving pace 81579
+ budget Groceries pace 248000
+ budget Transport pace 260400
+ budget Airtime & Data pace 111600
+ budget Church & Giving pace 77500
 [
   'You kept 21% of your income (K370,000).',
   'Most money went to Rent: K650,000 (48% of spending).',
