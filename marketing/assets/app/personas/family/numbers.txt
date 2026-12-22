@@ -1,17 +1,17 @@
-# What the app shows on 2026-12-21 for this persona (sample-data.mjs). Use these numbers in videos.
+# What the app shows on 2026-12-22 for this persona (sample-data.mjs). Use these numbers in videos.
 persona family - Parent of three, two salaries and a tailoring business - income a month 1750000
-safe 12852 leftToday 12852 days 11 available 141367.3469387755
-surplus 154905 needed 181633
- - warning "Children's school fees" is off track: it needs K100,000 a month but you are on course to save about K85,285. At this rate it takes 5 months instead of 4.
- - warning "Family car" is off track: it needs K81,633 a month but you are on course to save about K69,620. At this rate it takes 58 months instead of 49.
- - tip Tip: Groceries is your biggest everyday cost this month (K280,000). Cutting about K26,728 from spending this month would put your goals back on track.
+safe 14137 leftToday 14137 days 10 available 141367.3469387755
+surplus 169667 needed 181633
+ - warning "Children's school fees" is off track: it needs K100,000 a month but you are on course to save about K93,412. At this rate it takes 5 months instead of 4.
+ - warning "Family car" is off track: it needs K81,633 a month but you are on course to save about K76,255. At this rate it takes 53 months instead of 49.
+ - tip Tip: Groceries is your biggest everyday cost this month (K280,000). Cutting about K11,966 from spending this month would put your goals back on track.
  goal Children's school fees 100000
  goal Family car 81633
- budget Groceries pace 413333
- budget Transport pace 336571
- budget Airtime & Data pace 113667
- budget Church & Giving pace 59048
- budget Health pace 51667
+ budget Groceries pace 394545
+ budget Transport pace 321273
+ budget Airtime & Data pace 108500
+ budget Church & Giving pace 56364
+ budget Health pace 49318
 [
   'You kept 18% of your income (K315,000).',
   'Most money went to Rent: K500,000 (35% of spending).',
