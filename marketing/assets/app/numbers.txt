@@ -1,12 +1,12 @@
-# What the app shows on 2026-12-22 for this persona (sample-data.mjs). Use these numbers in videos.
+# What the app shows on 2026-12-23 for this persona (sample-data.mjs). Use these numbers in videos.
 persona corporate - Senior manager in Lilongwe, sells broilers on the side - income a month 1730000
-safe 12898 leftToday 12898 days 10 available 128982.40469208214
-surplus 251636 needed 234018
+safe 14331 leftToday 14331 days 9 available 128982.40469208214
+surplus 260826 needed 234018
  goal New car 161290
  goal Emergency fund 72727
- budget Transport pace 236727
- budget Airtime & Data pace 101455
- budget Church & Giving pace 70455
+ budget Transport pace 226435
+ budget Airtime & Data pace 97043
+ budget Church & Giving pace 67391
 [
   'You kept 21% of your income (K370,000).',
   'Most money went to Rent: K650,000 (48% of spending).',
