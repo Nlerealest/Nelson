@@ -1,13 +1,13 @@
-# What the app shows on 2026-12-24 for this persona (sample-data.mjs). Use these numbers in videos.
+# What the app shows on 2026-12-25 for this persona (sample-data.mjs). Use these numbers in videos.
 persona family - Parent of three, two salaries and a tailoring business - income a month 1750000
-safe 17671 leftToday 17671 days 8 available 141367.3469387755
-surplus 212167 needed 181633
+safe 16624 leftToday 16624 days 7 available 116367.3469387755
+surplus 196533 needed 181633
  goal Children's school fees 100000
  goal Family car 81633
- budget Transport pace 294500
- budget Airtime & Data pace 99458
- budget Church & Giving pace 51667
- budget Health pace 45208
+ budget Transport pace 282720
+ budget Airtime & Data pace 95480
+ budget Church & Giving pace 49600
+ budget Health pace 43400
 [
   'You kept 18% of your income (K315,000).',
   'Most money went to Rent: K500,000 (35% of spending).',
